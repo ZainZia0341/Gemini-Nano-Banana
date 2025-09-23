@@ -1,0 +1,24 @@
+[
+  {
+    "parts": [
+      {
+        "text": "generate a cat image for me with hat"
+      }
+    ],
+    "role": "user"
+  },
+  {
+    "parts": [
+      {
+        "text": "here is the cat image with hat"
+      },
+      {
+        "inlineData": {
+          "data": "aGVyZSBpcyBhIGNhdCBpbWFnZSB3aXRoIGEgcmFuZG9tIGJ5dGVz",
+          "mimeType": "image/png"
+        }
+      }
+    ],
+    "role": "model"
+  }
+]
