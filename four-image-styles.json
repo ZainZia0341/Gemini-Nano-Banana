@@ -1,0 +1,14 @@
+{
+  "traditional_cartoon": {
+    "style_description": "Classic Western children’s cartoon with dynamic action poses, thick black outlines, and saturated primary colors. Simple, readable shapes with gentle squash-and-stretch; minimal cel shading plus occasional halftone/texture for backgrounds. Clear silhouettes, bold sound/motion cues (whoosh lines, dust puffs). Warm, playful tone; compositions uncluttered and story-first."
+  },
+  "anime_kid_style": {
+    "style_description": "Kid-friendly anime with rounded features, large expressive eyes (soft highlights), and slightly enlarged head/hand proportions (not chibi). Playful, colorful hair with bright edge highlights; clean line art and soft gradients. Add shōnen-style energy cues—speed lines, sparkle accents, wind sweeps—kept gentle and age-appropriate. Warm pastel-leaning palette, tidy backgrounds, light rim light; avoid edgy/adult themes or heavy contrast."
+  },
+  "three_d_kid_style": {
+    "style_description": "Stylized 3D for kids: rounded forms, simplified anatomy, and cozy PBR materials (soft fabric weave, matte wood, gentle skin SSS). Cinematic but friendly lighting with rim light and occasional god rays; mild DOF and SSAO for depth. Emissive glows for magic cues; avoid hyper-real pores or gritty textures. Warm/cool color contrast for drama while keeping a safe, inviting feel."
+  },
+  "chibi": {
+    "style_description": "Ultra-cute chibi with super-deformed proportions: oversized heads, tiny bodies, big sparkling eyes, and simplified features. Thick, rounded outlines with soft line-weight variation; pastel neutrals and gentle gradients. Puffy shapes, blush marks, sticker-like star/heart sparkles, tiny motion lines. Minimal shading, no clutter or heavy contrast—instant readability and maximum adorableness."
+  }
+}
